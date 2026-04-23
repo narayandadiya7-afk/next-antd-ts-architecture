@@ -1,0 +1,55 @@
+/* Custom styles for React Quill Editor */
+.rich-text-editor .ql-editor {
+  min-height: 200px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.rich-text-editor .ql-toolbar {
+  border-top: 1px solid #d9d9d9;
+  border-left: 1px solid #d9d9d9;
+  border-right: 1px solid #d9d9d9;
+}
+
+.rich-text-editor .ql-container {
+  border-bottom: 1px solid #d9d9d9;
+  border-left: 1px solid #d9d9d9;
+  border-right: 1px solid #d9d9d9;
+}
+
+.rich-text-editor .ql-editor.ql-blank::before {
+  font-style: italic;
+  color: #bfbfbf;
+}
+
+/* Focus state */
+.rich-text-editor:focus-within .ql-toolbar,
+.rich-text-editor:focus-within .ql-container {
+  border-color: #1890ff;
+}
+
+/* Error state */
+.ant-form-item-has-error .rich-text-editor .ql-toolbar,
+.ant-form-item-has-error .rich-text-editor .ql-container {
+  border-color: #ff4d4f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .rich-text-editor .ql-toolbar {
+    flex-wrap: wrap;
+  }
+  
+  .rich-text-editor .ql-editor {
+    min-height: 150px;
+  }
+}
+
+/* Custom button styling for better integration with Ant Design */
+.rich-text-editor .ql-toolbar button:hover {
+  color: #1890ff;
+}
+
+.rich-text-editor .ql-toolbar button.ql-active {
+  color: #1890ff;
+}
